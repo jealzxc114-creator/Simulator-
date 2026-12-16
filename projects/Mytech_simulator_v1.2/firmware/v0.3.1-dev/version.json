@@ -1,0 +1,29 @@
+{
+  "product": "Mytech_simulator_v1.2",
+  "firmwareVersion": "0.3.1-dev",
+  "releaseStatus": "development",
+  "source": {
+    "repository": "https://github.com/krarokkrara-alt/Simulator-Group",
+    "path": "Mytech_simulator_v1.2/development/ESP32_WiFi_StandAlone_Test",
+    "branch": "main",
+    "snapshotCommit": "c4b907e4eba9a142d441688d9fe5272fbf62481f"
+  },
+  "build": {
+    "fqbn": "esp32:esp32:esp32",
+    "arduinoCli": "1.5.1",
+    "esp32Core": "3.3.11",
+    "freshBuildVerifiedForThisSnapshot": false,
+    "historicalApplicationSha256": "130d6e59c3a5b6b902ef530db253062e61a49d3da15462d4d37acd16549c89be"
+  },
+  "device": {
+    "identityVerifiedThisSession": false,
+    "uploadedThisSession": false,
+    "knownHistoricalBoard": "ESP32-D0WD-V3, 4 MB, COM7 (2026-10-04)",
+    "currentPortCandidate": "COM4 (CP210x; chip identity unverified)"
+  },
+  "ui": {
+    "live": "embedded in firmware-source/ESP32_WiFi_StandAlone_Test/WebPage.h; http://192.168.4.1 after connecting to the ESP32 access point",
+    "preview": "ui-preview/index.html (offline mock; does not control hardware)"
+  }
+}
+
